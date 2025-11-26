@@ -1,7 +1,8 @@
 
-# PROJECT_NAME
+# OpenProject
 
-*...*
+[OpenProject Documentation][0]
+[Docker Compose bootstrap configuration][10]
 
 ## usage
 
@@ -74,4 +75,5 @@ docker stop service-proxy # service name
 
 ## reference documents
 
-[0]: https://github.com/i8degrees-dockerfiles
+[0]: https://www.openproject.org/docs/getting-started/
+[10]: https://github.com/opf/openproject-docker-compose.git
