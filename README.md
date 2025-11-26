@@ -1,8 +1,8 @@
 
 # OpenProject
 
-[OpenProject Documentation][0]
-[Docker Compose bootstrap configuration][10]
+- [OpenProject Documentation][0]
+- [Docker Compose bootstrap configuration][10]
 
 ## usage
 
